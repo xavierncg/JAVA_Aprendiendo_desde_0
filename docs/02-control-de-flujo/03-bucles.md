@@ -10,6 +10,6 @@ ejemplo:
 for (int = 1; i <= 5; i++){
     System.out.println("Numero: " + i);
 }
-
+![alt text](image.png)
 los usaremos dependiendo el caso que necesitemos.
 
