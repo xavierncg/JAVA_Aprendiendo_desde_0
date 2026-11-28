@@ -19,15 +19,15 @@ public class GradeCalculator {
             
             int sumatoria = nota1 + nota2 + nota3;
             double promedio = sumatoria / 3.0;
-
-            System.out.println("\nEl Promedio es :" + promedio);
-            boolean isAproved = (promedio >= 7.0 || promedio >= 4.0);
-            boolean notPassed = (promedio < 4.0 || promedio >=0);
             
+            System.out.println("\nEl Promedio es :" + promedio);
+            
+            boolean isAproved = (promedio >= 7.0 || promedio >= 4.0);
+            boolean notPassed = (promedio < 4.0 || promedio >= 0);
             
             if (isAproved) {
                 System.out.println("El estudiante (" + nombre + ") ha aprobado con un promedio de: (" + promedio + ")");
-            } 
+            }
             else if (notPassed) {
                 System.out.println("El estudiante (" + nombre + ") ha reprobado con un promedio de: (" + promedio + ")");
             }
